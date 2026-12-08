@@ -1,0 +1,47 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Android generated files
+**/build/
+.gradle/
+.kotlin/
+.idea/
+
+# Local configuration and secrets
+local.properties
+secrets.properties
+.env
+.env.*
+
+# Signing keys
+*.jks
+*.keystore
+*.pem
+
+# Generated packages
+*.apk
+*.aab
+
+
+# Temporary backups
+*.backup
+*.bak
+
+# Android signing files
+*.jks
+*.keystore
+secrets.properties
+
